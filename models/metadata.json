@@ -1,0 +1,75 @@
+{
+  "created_utc": "2026-11-04T15:57:23+00:00",
+  "dataset": {
+    "source": "https://github.com/spMohanty/PlantVillage-Dataset",
+    "commit": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+    "licence": "CC BY-SA 3.0",
+    "classes": [
+      "Tomato___healthy",
+      "Tomato___Late_blight"
+    ]
+  },
+  "img_size": 128,
+  "preprocessing": "open_image (EXIF transpose, RGB) -> bilinear resize to IMG_SIZE -> uint8; model's first layer Rescaling(1/255)",
+  "split_counts": {
+    "test": {
+      "Tomato___Late_blight": 290,
+      "Tomato___healthy": 240
+    },
+    "train": {
+      "Tomato___Late_blight": 1328,
+      "Tomato___healthy": 1111
+    },
+    "val": {
+      "Tomato___Late_blight": 291,
+      "Tomato___healthy": 240
+    }
+  },
+  "n_groups": 1530,
+  "epochs_trained": 12,
+  "train_seconds": 1084.8,
+  "metrics": {
+    "val": {
+      "accuracy": 0.9905838041431262,
+      "precision_late_blight": 0.9965277777777778,
+      "recall_late_blight": 0.9862542955326461,
+      "f1_late_blight": 0.9913644214162349,
+      "recall_healthy": 0.9958333333333333,
+      "confusion_matrix": [
+        [
+          239,
+          1
+        ],
+        [
+          4,
+          287
+        ]
+      ],
+      "n": 531
+    },
+    "test": {
+      "accuracy": 0.9905660377358491,
+      "precision_late_blight": 0.9930795847750865,
+      "recall_late_blight": 0.9896551724137931,
+      "f1_late_blight": 0.9913644214162349,
+      "recall_healthy": 0.9916666666666667,
+      "confusion_matrix": [
+        [
+          238,
+          2
+        ],
+        [
+          3,
+          287
+        ]
+      ],
+      "n": 530
+    }
+  },
+  "uncertain_below": 0.7,
+  "versions": {
+    "python": "3.11.13",
+    "tensorflow": "2.16.2",
+    "keras": "3.15.1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "0": {
+    "folder": "Tomato___healthy",
+    "display": "Healthy",
+    "diseased": false
+  },
+  "1": {
+    "folder": "Tomato___Late_blight",
+    "display": "Late blight",
+    "diseased": true
+  }
+}

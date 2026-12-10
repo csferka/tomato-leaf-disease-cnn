@@ -1,0 +1,38 @@
+{
+  "val": {
+    "accuracy": 0.9905838041431262,
+    "precision_late_blight": 0.9965277777777778,
+    "recall_late_blight": 0.9862542955326461,
+    "f1_late_blight": 0.9913644214162349,
+    "recall_healthy": 0.9958333333333333,
+    "confusion_matrix": [
+      [
+        239,
+        1
+      ],
+      [
+        4,
+        287
+      ]
+    ],
+    "n": 531
+  },
+  "test": {
+    "accuracy": 0.9905660377358491,
+    "precision_late_blight": 0.9930795847750865,
+    "recall_late_blight": 0.9896551724137931,
+    "f1_late_blight": 0.9913644214162349,
+    "recall_healthy": 0.9916666666666667,
+    "confusion_matrix": [
+      [
+        238,
+        2
+      ],
+      [
+        3,
+        287
+      ]
+    ],
+    "n": 530
+  }
+}
